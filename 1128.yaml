@@ -62,8 +62,6 @@ proxy-groups:
     - 🇭🇰 香港 18
     - 🇭🇰 香港 19
     - 🇭🇰 香港 20
-    - 🇭🇰 香港 21
-    - 🇭🇰 香港 22
 
 rules:
 - DOMAIN-SUFFIX,appspot.com,节点选择
