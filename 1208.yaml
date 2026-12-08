@@ -18,6 +18,7 @@ dns:
   - 119.29.29.29
   - 114.114.114.114
 
+proxies:
   - {name: 🇭🇰 香港-01, server: jebsen.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: mu507.pages.dev}}}
   - {name: 🇭🇰 香港-02, server: www.hthkh.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: mu507.pages.dev}}}
   - {name: 🇭🇰 香港-03, server: www.caritas.org.hk, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: mu507.pages.dev}}}
