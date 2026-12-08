@@ -7,13 +7,16 @@ external-controller: 0.0.0.0:9090
 dns:
   enable: true
   ipv6: true
-  enhanced-mode: fake-ip
-  fake-ip-range: 198.18.0.1/16
-  fake-ip-range6: fdfe:dcba:9876::1/64
-  respect-rules: true
-  use-hosts: true
-  listen: 127.0.0.1:7874
   default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  - 114.114.114.114
+  use-hosts: true
+  nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  - https://223.5.5.5/dns-query
+  - https://223.6.6.6/dns-query
   - 223.5.5.5
   - 119.29.29.29
   - 114.114.114.114
