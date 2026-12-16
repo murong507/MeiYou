@@ -37,19 +37,21 @@ dns:
 
 proxies:
   - {name: 🇭🇰 香港-01, server: 47.83.19.187, port: 8443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-02, server: 216.236.51.29, port: 1891, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-03, server: 47.83.19.187, port: 8443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-04, server: 47.76.55.63, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-05, server: 163.52.242.142, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-06, server: 202.148.220.176, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-07, server: jebsen.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-08, server: www.hthkh.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-09, server: www.caritas.org.hk, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-10, server: www.aeon.com.hk, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-11, server: news.cathaypacific.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-12, server: hongkongairport.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-13, server: www.mplus.org.hk, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
-  - {name: 🇭🇰 香港-14, server: citysuper.com.hk, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-02, server: 47.83.19.187, port: 8443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-03, server: 34.96.247.17, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-04, server: 38.147.171.13, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-05, server: 149.104.28.62, port: 8443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-06, server: 149.104.27.213, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-07, server: 103.143.81.178, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-08, server: 47.76.55.63, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-09, server: 202.148.220.176, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-10, server: jebsen.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-11, server: www.hthkh.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-12, server: www.aeon.com.hk, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-13, server: news.cathaypacific.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-14, server: hongkongairport.com, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-15, server: www.mplus.org.hk, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
+  - {name: 🇭🇰 香港-16, server: citysuper.com.hk, port: 443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, udp: true}
  
 proxy-groups:
 - name: 节点选择
@@ -69,6 +71,8 @@ proxy-groups:
     - 🇭🇰 香港-12
     - 🇭🇰 香港-13
     - 🇭🇰 香港-14
+    - 🇭🇰 香港-15
+    - 🇭🇰 香港-16
 
 rules:
 - DOMAIN-SUFFIX,appspot.com,节点选择
