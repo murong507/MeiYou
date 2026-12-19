@@ -32,11 +32,15 @@ dns:
   - 119.29.29.29
 
 proxies:
-  - {"name":"🇭🇰 香港 A 01","type":"trojan","server":"vd.fireduocc.com","port":12722,"password":"a6ecf85e-82a1-4b6b-a9fd-d07129fa5f01","udp":true,"skip-cert-verify":true,"sni":"dynamodb.ap-east-1.amazonaws.com","network":tcp}
-  - {"name":"🇭🇰 香港 A 02","type":"trojan","server":"vd.fireduocc.com","port":24572,"password":"a6ecf85e-82a1-4b6b-a9fd-d07129fa5f01","udp":true,"skip-cert-verify":true,"sni":"v1-dy.ixigua.com","network":tcp}
-  - {"name":"🇭🇰 香港 A 03","type":"trojan","server":"vd.fireduocc.com","port":27896,"password":"a6ecf85e-82a1-4b6b-a9fd-d07129fa5f01","udp":true,"skip-cert-verify":true,"sni":"v1-dy.ixigua.com","network":tcp}
-  - {"name":"🇭🇰 香港 A 04","type":"trojan","server":"vd.fireduocc.com","port":24572,"password":"a6ecf85e-82a1-4b6b-a9fd-d07129fa5f01","udp":true,"skip-cert-verify":true,"sni":"v1-dy.ixigua.com","network":tcp}
-
+  - {"name":"🇭🇰 香港 A 01","type":"trojan","server":"2xp.fireduocc.com","port":22501,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"i1.hdslb.com","udp":true}
+  - {"name":"🇭🇰 香港 A 02","type":"trojan","server":"2xp.fireduocc.com","port":22502,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"i1.hdslb.com","udp":true}
+  - {"name":"🇭🇰 香港 A 03","type":"trojan","server":"2xp.fireduocc.com","port":22503,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"i1.hdslb.com","udp":true}
+  - {"name":"🇭🇰 香港 A 04","type":"trojan","server":"iepl.fireduocc.com","port":23501,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"i1.hdslb.com","udp":true}
+  - {"name":"🇭🇰 香港 A 05","type":"trojan","server":"vd.fireduocc.com","port":12722,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"v1-dy.ixigua.com","udp":true}
+  - {"name":"🇭🇰 香港 A 06","type":"trojan","server":"vd.fireduocc.com","port":16258,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"v1-dy.ixigua.com","udp":true}
+  - {"name":"🇭🇰 香港 A 07","type":"trojan","server":"vd.fireduocc.com","port":27896,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"v1-dy.ixigua.com","udp":true}
+  - {"name":"🇭🇰 香港 A 08","type":"trojan","server":"2xp.fireduocc.com","port":24572,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"v1-dy.ixigua.com","udp":true}
+  
   - {"name":"🇭🇰 香港 B 01","type":"trojan","server":"vd.fireduocc.com","port":16258,"password":"afcdd90e-72a2-439e-b449-1c6b0267690d","udp":true,"skip-cert-verify":true,"sni":"dynamodb.ap-east-1.amazonaws.com","network":tcp}
   - {"name":"🇭🇰 香港 B 02","type":"trojan","server":"vd.fireduocc.com","port":24572,"password":"afcdd90e-72a2-439e-b449-1c6b0267690d","udp":true,"skip-cert-verify":true,"sni":"v1-dy.ixigua.com","network":tcp}
   - {"name":"🇭🇰 香港 B 03","type":"trojan","server":"vd.fireduocc.com","port":27896,"password":"afcdd90e-72a2-439e-b449-1c6b0267690d","udp":true,"skip-cert-verify":true,"sni":"v1-dy.ixigua.com","network":tcp}
@@ -63,6 +67,10 @@ proxy-groups:
     - "🇭🇰 香港 A 02"
     - "🇭🇰 香港 A 03"
     - "🇭🇰 香港 A 04"
+    - "🇭🇰 香港 A 05"
+    - "🇭🇰 香港 A 06"
+    - "🇭🇰 香港 A 07"
+    - "🇭🇰 香港 A 08"
     - "🇭🇰 香港 B 01"
     - "🇭🇰 香港 B 02"
     - "🇭🇰 香港 B 03"
