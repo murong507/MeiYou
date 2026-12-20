@@ -40,6 +40,7 @@ proxies:
   - {"name":"🇭🇰 香港 A 02","type":"anytls","server":"5641sdds.df6h451rh.xin","port":443,"password":"0324fbc29561","servername":"images.ctfassets.net","sni":"images.ctfassets.net","client-fingerprint":chrome,"tls":true,"skip-cert-verify":true}
   - {"name":"🇭🇰 香港 B 01","type":socks5,"server":"47.242.19.215","port":8899,"username":"admin","password":"admin"}
   - {"name":"🇭🇰 香港 B 02","type":socks5,"server":"8.210.222.7","port":6666,"username":"6666","password":"6666"}
+
 proxy-groups:
 - name: 节点选择
   type: select
