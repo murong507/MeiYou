@@ -11,31 +11,23 @@ dns:
     - 223.5.5.5
 
 proxies:
-  - {"name":"🇭🇰 香港 A 01","type":"anytls","server":"ibsdsf.df6h451rh.xin","port":443,"password":"2902c46c8493","sni":"docs.microsoft.com","client-fingerprint":chrome,"skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 A 02","type":"anytls","server":"5641sdds.df6h451rh.xin","port":443,"password":"0324fbc29561","sni":"images.ctfassets.net","client-fingerprint":chrome,"skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 A 01","type":"anytls","server":"hypecvyatnfdqcqvky.ffssslsonline.buzz","port":27734,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"akahkakhknmbzqwcnpy.jiedddym.com"}
+  - {"name":"🇭🇰 香港 A 02","type":"anytls","server":"hypecvyatnfdqcqvky.ffssslsonline.buzz","port":13021,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"yydsxgjkhkbscwl.jiedddym.com"}
+  - {"name":"🇭🇰 香港 A 03","type":"anytls","server":"tclalbrvzebqqhgutv.ffssslsonline.buzz","port":48513,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"yydsxgjkhkbscwl.jiedddym.com"}
+  - {"name":"🇭🇰 香港 A 04","type":"anytls","server":"tclalbrvzebqqhgutv.ffssslsonline.buzz","port":18692,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"akahkakhknmbzqwcnpy.jiedddym.com"}
+  - {"name":"🇭🇰 香港 A 05","type":"anytls","server":"ibsdsf.df6h451rh.xin","port":443,"password":"2902c46c8493","sni":"docs.microsoft.com","client-fingerprint":chrome,"skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 A 06","type":"anytls","server":"5641sdds.df6h451rh.xin","port":443,"password":"0324fbc29561","sni":"images.ctfassets.net","client-fingerprint":chrome,"skip-cert-verify":true,"udp":true}
 
-  - {"name":"🇭🇰 香港 B 01","type":"ss","server":"synctech.129890981988.top","port":50001,"cipher":"2022-blake3-aes-128-gcm","password":"YTIxN2Y2YjU0YTQ2NWM2OQ==:Y2RiYjk5OGItNmViYy00NQ==","udp":true}
-  - {"name":"🇭🇰 香港 B 02","type":"ss","server":"synctech.129890981988.top","port":50001,"cipher":"2022-blake3-aes-128-gcm","password":"YTIxN2Y2YjU0YTQ2NWM2OQ==:Y2RiYjk5OGItNmViYy00NQ==","udp":true}
-  - {"name":"🇭🇰 香港 B 03","type":"ss","server":"synctech.129890981988.top","port":50001,"cipher":"2022-blake3-aes-128-gcm","password":"YTIxN2Y2YjU0YTQ2NWM2OQ==:Y2RiYjk5OGItNmViYy00NQ==","udp":true}
-  - {"name":"🇭🇰 香港 B 04","type":"ss","server":"synctech.129890981988.top","port":50001,"cipher":"2022-blake3-aes-128-gcm","password":"YTIxN2Y2YjU0YTQ2NWM2OQ==:Y2RiYjk5OGItNmViYy00NQ==","udp":true}
-  - {"name":"🇭🇰 香港 B 05","type":"ss","server":"synctech.129890981988.top","port":50001,"cipher":"2022-blake3-aes-128-gcm","password":"YTIxN2Y2YjU0YTQ2NWM2OQ==:Y2RiYjk5OGItNmViYy00NQ==","udp":true}
-  - {"name":"🇭🇰 香港 B 06","type":"ss","server":"synctech.129890981988.top","port":50001,"cipher":"2022-blake3-aes-128-gcm","password":"YTIxN2Y2YjU0YTQ2NWM2OQ==:Y2RiYjk5OGItNmViYy00NQ==","udp":true}
-
-  - {"name":"🇭🇰 香港 C 01","server":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","port":21538,"type":"hysteria2","password":"10dcd275-727b-4aed-bafb-85c7769c8a39","auth":"10dcd275-727b-4aed-bafb-85c7769c8a39","sni":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 C 02","server":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","port":21537,"type":"hysteria2","password":"10dcd275-727b-4aed-bafb-85c7769c8a39","auth":"10dcd275-727b-4aed-bafb-85c7769c8a39","sni":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 C 03","server":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","port":21538,"type":"hysteria2","password":"5009840b-f760-4b0d-93fb-fd3f8ae1c938","auth":"5009840b-f760-4b0d-93fb-fd3f8ae1c938","sni":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 C 04","server":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","port":21537,"type":"hysteria2","password":"5009840b-f760-4b0d-93fb-fd3f8ae1c938","auth":"5009840b-f760-4b0d-93fb-fd3f8ae1c938","sni":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 C 05","server":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","port":21538,"type":"hysteria2","password":"ac4fcf60-3956-4f3f-8dda-dc58c81087de","auth":"ac4fcf60-3956-4f3f-8dda-dc58c81087de","sni":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 C 06","server":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","port":21537,"type":"hysteria2","password":"ac4fcf60-3956-4f3f-8dda-dc58c81087de","auth":"ac4fcf60-3956-4f3f-8dda-dc58c81087de","sni":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 C 07","server":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","port":21538,"type":"hysteria2","password":"1d161478-2155-4aa1-bf1d-0abadabc2142","auth":"1d161478-2155-4aa1-bf1d-0abadabc2142","sni":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 C 08","server":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","port":21537,"type":"hysteria2","password":"1d161478-2155-4aa1-bf1d-0abadabc2142","auth":"1d161478-2155-4aa1-bf1d-0abadabc2142","sni":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 C 09","server":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","port":21538,"type":"hysteria2","password":"1d8374a1-3539-4593-a915-0e601b297df3","auth":"1d8374a1-3539-4593-a915-0e601b297df3","sni":"snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 C 10","server":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","port":21537,"type":"hysteria2","password":"1d8374a1-3539-4593-a915-0e601b297df3","auth":"1d8374a1-3539-4593-a915-0e601b297df3","sni":"snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com","skip-cert-verify":true,"udp":true}
-
-  - {"name":"🇭🇰 香港 D 01","type":"vless","server":"38.55.198.250","port":443,"uuid":"75f6afdb-8293-402f-8919-83bc75c92ba6","tls":true,"skip-cert-verify":false,"servername":"mu507.pages.dev","client-fingerprint":firefox,"network":ws,"ws-opts":{"path":"/proxyip=ProxyIP.HK.CMLiussss.net","headers":{"Host":"mu507.pages.dev"}}}
-  - {"name":"🇭🇰 香港 D 02","type":"vless","server":"149.104.26.89","port":443,"uuid":"75f6afdb-8293-402f-8919-83bc75c92ba6","tls":true,"skip-cert-verify":false,"servername":"mu507.pages.dev","client-fingerprint":firefox,"network":ws,"ws-opts":{"path":"/proxyip=ProxyIP.HK.CMLiussss.net","headers":{"Host":"mu507.pages.dev"}}}
-  - {"name":"🇭🇰 香港 D 03","type":"vless","server":"103.143.81.178","port":443,"uuid":"75f6afdb-8293-402f-8919-83bc75c92ba6","tls":true,"skip-cert-verify":false,"servername":"mu507.pages.dev","client-fingerprint":firefox,"network":ws,"ws-opts":{"path":"/proxyip=ProxyIP.HK.CMLiussss.net","headers":{"Host":"mu507.pages.dev"}}}
-  - {"name":"🇭🇰 香港 D 04","type":"vless","server":"38.147.171.13","port":443,"uuid":"75f6afdb-8293-402f-8919-83bc75c92ba6","tls":true,"skip-cert-verify":false,"servername":"mu507.pages.dev","client-fingerprint":firefox,"network":ws,"ws-opts":{"path":"/proxyip=ProxyIP.HK.CMLiussss.net","headers":{"Host":"mu507.pages.dev"}}}
+  - {"name":"🇭🇰 香港 B 01","type":"vless","server":"hslhgnteftgvncaplt.ffssslsonline.buzz","port":60432,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA","short-id":"f3d8f175622f37"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 02","type":"vless","server":"hslhgnteftgvncaplt.ffssslsonline.buzz","port":35650,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"RXsWNt9puDIZBbcJ27vYC5IoMJD5nmI_qvV7YzM-X1g","short-id":"e95b86a72e5c8e"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 03","type":"vless","server":"ipgybrcghybufuvsjd.ffssslsonline.buzz","port":10967,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA","short-id":"f3d8f175622f37"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 04","type":"vless","server":"42.200.230.42","port":443,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"XdOoAEjTEhgxIw0Li2FSgkJdz6ugjwh0RJIud3FZAE8","short-id":"6a67a108dce628"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 05","type":"vless","server":"ipgybrcghybufuvsjd.ffssslsonline.buzz","port":64384,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A","short-id":"e9d638b375f67e5b"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 06","type":"vless","server":"209.9.201.184","port":443,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A","short-id":"e9d638b375f67e5b"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 07","type":"vless","server":"hslhgnteftgvncaplt.ffssslsonline.buzz","port":47028,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A","short-id":"e9d638b375f67e5b"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 08","type":"vless","server":"hslhgnteftgvncaplt.ffssslsonline.buzz","port":10537,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"XdOoAEjTEhgxIw0Li2FSgkJdz6ugjwh0RJIud3FZAE8","short-id":"6a67a108dce628"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 09","type":"vless","server":"ipgybrcghybufuvsjd.ffssslsonline.buzz","port":44577,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"XdOoAEjTEhgxIw0Li2FSgkJdz6ugjwh0RJIud3FZAE8","short-id":"6a67a108dce628"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 10","type":"vless","server":"ymgfsfdjccggffxmmx.ffssslsonline.buzz","port":44761,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A","short-id":"e9d638b375f67e5b"},"client-fingerprint":ios,"network":tcp}
  
 proxy-groups:
 - name: 节点选择
@@ -43,26 +35,20 @@ proxy-groups:
   proxies:  
     - 🇭🇰 香港 A 01
     - 🇭🇰 香港 A 02
+    - 🇭🇰 香港 A 03
+    - 🇭🇰 香港 A 04
+    - 🇭🇰 香港 A 05
+    - 🇭🇰 香港 A 06
     - 🇭🇰 香港 B 01
     - 🇭🇰 香港 B 02
     - 🇭🇰 香港 B 03
     - 🇭🇰 香港 B 04
     - 🇭🇰 香港 B 05
     - 🇭🇰 香港 B 06
-    - 🇭🇰 香港 C 01
-    - 🇭🇰 香港 C 02
-    - 🇭🇰 香港 C 03
-    - 🇭🇰 香港 C 04
-    - 🇭🇰 香港 C 05
-    - 🇭🇰 香港 C 06
-    - 🇭🇰 香港 C 07
-    - 🇭🇰 香港 C 08
-    - 🇭🇰 香港 C 09
-    - 🇭🇰 香港 C 10
-    - 🇭🇰 香港 D 01
-    - 🇭🇰 香港 D 02
-    - 🇭🇰 香港 D 03
-    - 🇭🇰 香港 D 04
+    - 🇭🇰 香港 B 07
+    - 🇭🇰 香港 B 08
+    - 🇭🇰 香港 B 09
+    - 🇭🇰 香港 B 10
 
 rules:
 - DOMAIN-SUFFIX,appspot.com,节点选择
