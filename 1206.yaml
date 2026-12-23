@@ -20,7 +20,6 @@ proxies:
   - {name: 🇭🇰 香港 07, server: 104.17.215.213, port: 2083, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: mu507.pages.dev}}}
   - {name: 🇭🇰 香港 08, server: 104.19.50.164, port: 8443, type: trojan, password: 75f6afdb-8293-402f-8919-83bc75c92ba6, sni: mu507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: mu507.pages.dev}}}
 
- 
 proxy-groups:
 - name: 节点选择
   type: select
