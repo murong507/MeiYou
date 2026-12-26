@@ -11,53 +11,28 @@ dns:
     - 223.5.5.5
 
 proxies:
-  - {"name":"🇭🇰 香港 A 01","type":"anytls","server":"hypecvyatnfdqcqvky.ffssslsonline.buzz","port":27734,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"akahkakhknmbzqwcnpy.jiedddym.com"}
-  - {"name":"🇭🇰 香港 A 02","type":"anytls","server":"hypecvyatnfdqcqvky.ffssslsonline.buzz","port":13021,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"yydsxgjkhkbscwl.jiedddym.com"}
-  - {"name":"🇭🇰 香港 A 03","type":"anytls","server":"tclalbrvzebqqhgutv.ffssslsonline.buzz","port":48513,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"yydsxgjkhkbscwl.jiedddym.com"}
-  - {"name":"🇭🇰 香港 A 04","type":"anytls","server":"tclalbrvzebqqhgutv.ffssslsonline.buzz","port":18692,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"akahkakhknmbzqwcnpy.jiedddym.com"}
-  - {"name":"🇭🇰 香港 A 05","type":"anytls","server":"ibsdsf.df6h451rh.xin","port":443,"password":"2902c46c8493","sni":"docs.microsoft.com","client-fingerprint":chrome,"skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 A 06","type":"anytls","server":"5641sdds.df6h451rh.xin","port":443,"password":"0324fbc29561","sni":"images.ctfassets.net","client-fingerprint":chrome,"skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 A 01","type":"anytls","server":"tclalbrvzebqqhgutv.ffssslsonline.buzz","port":48513,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"yydsxgjkhkbscwl.jiedddym.com"}
+  - {"name":"🇭🇰 香港 A 02","type":"anytls","server":"tclalbrvzebqqhgutv.ffssslsonline.buzz","port":18692,"password":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","udp":true,"sni":"akahkakhknmbzqwcnpy.jiedddym.com"}
 
-  - {"name":"🇭🇰 香港 B 01","type":"vless","server":"hslhgnteftgvncaplt.ffssslsonline.buzz","port":60432,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA","short-id":"f3d8f175622f37"},"client-fingerprint":ios,"network":tcp}
-  - {"name":"🇭🇰 香港 B 02","type":"vless","server":"hslhgnteftgvncaplt.ffssslsonline.buzz","port":35650,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"RXsWNt9puDIZBbcJ27vYC5IoMJD5nmI_qvV7YzM-X1g","short-id":"e95b86a72e5c8e"},"client-fingerprint":ios,"network":tcp}
-  - {"name":"🇭🇰 香港 B 03","type":"vless","server":"ipgybrcghybufuvsjd.ffssslsonline.buzz","port":10967,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA","short-id":"f3d8f175622f37"},"client-fingerprint":ios,"network":tcp}
-  - {"name":"🇭🇰 香港 B 04","type":"vless","server":"ipgybrcghybufuvsjd.ffssslsonline.buzz","port":64384,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A","short-id":"e9d638b375f67e5b"},"client-fingerprint":ios,"network":tcp}
-  - {"name":"🇭🇰 香港 B 05","type":"vless","server":"hslhgnteftgvncaplt.ffssslsonline.buzz","port":47028,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A","short-id":"e9d638b375f67e5b"},"client-fingerprint":ios,"network":tcp}
-  - {"name":"🇭🇰 香港 B 06","type":"vless","server":"hslhgnteftgvncaplt.ffssslsonline.buzz","port":10537,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"XdOoAEjTEhgxIw0Li2FSgkJdz6ugjwh0RJIud3FZAE8","short-id":"6a67a108dce628"},"client-fingerprint":ios,"network":tcp}
-  - {"name":"🇭🇰 香港 B 07","type":"vless","server":"ipgybrcghybufuvsjd.ffssslsonline.buzz","port":44577,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"XdOoAEjTEhgxIw0Li2FSgkJdz6ugjwh0RJIud3FZAE8","short-id":"6a67a108dce628"},"client-fingerprint":ios,"network":tcp}
-  - {"name":"🇭🇰 香港 B 08","type":"vless","server":"ymgfsfdjccggffxmmx.ffssslsonline.buzz","port":44761,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A","short-id":"e9d638b375f67e5b"},"client-fingerprint":ios,"network":tcp}
-
-  - {"name":"🇭🇰 香港 C 01","type":"vless","server":"aws-link1.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"fastcdn.hoyoverse.com","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"TF960L2RQcljFhnd6GKHRO82TGpefFLT25BY-KSuwxA","short-id":"c8660f6e"},"network":tcp}
-  - {"name":"🇭🇰 香港 C 02","type":"vless","server":"aws-link2.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"fastcdn.hoyoverse.com","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"ypy2n5s98wb2NQfVnOG_nvyXk329g_PAZCTerKcMi28","short-id":"6afd82c0"},"network":tcp}
-  - {"name":"🇭🇰 香港 C 03","type":"vless","server":"aws-link5.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"fastcdn.hoyoverse.com","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"HfZeg7YPEWJMQKBXctbNZBuBAk1CW98FoJ7AEyCEdQQ","short-id":"a49232a7"},"network":tcp}
-  - {"name":"🇭🇰 香港 C 04","type":"vless","server":"aws-link4.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"www.lamer.com.hk","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"wlh6mFICApoUIVqqQRBbS7o5X3sveqUJCRc54bH0XSg","short-id":"a31b59fe"},"network":tcp}
-  - {"name":"🇭🇰 香港 C 05","type":"vless","server":"aws-link3.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"www.lamer.com.hk","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"ux5T2jsYXnAMuf4eILTucbcX1xd1OwocOEkYetmUyAs","short-id":"3206e665"},"network":tcp}
-  - {"name":"🇭🇰 香港 C 06","type":"vless","server":"aws-link3.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"www.lamer.com.hk","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"ux5T2jsYXnAMuf4eILTucbcX1xd1OwocOEkYetmUyAs","short-id":"3206e665"},"network":tcp}
-  
-proxy-groups:
+  - {"name":"🇭🇰 香港 B 01","type":"vless","server":"ymgfsfdjccggffxmmx.ffssslsonline.buzz","port":44761,"uuid":"6fd67056-b936-4e7c-bf43-fc4b69c965d8","alterId":0,"cipher":auto,"udp":true,"flow":"xtls-rprx-vision","encryption":null,"tls":true,"skip-cert-verify":true,"servername":"fastcdn.hoyoverse.com","reality-opts":{"public-key":"k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A","short-id":"e9d638b375f67e5b"},"client-fingerprint":ios,"network":tcp}
+  - {"name":"🇭🇰 香港 B 02","type":"vless","server":"aws-link1.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"fastcdn.hoyoverse.com","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"TF960L2RQcljFhnd6GKHRO82TGpefFLT25BY-KSuwxA","short-id":"c8660f6e"},"network":tcp}
+  - {"name":"🇭🇰 香港 B 03","type":"vless","server":"aws-link2.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"fastcdn.hoyoverse.com","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"ypy2n5s98wb2NQfVnOG_nvyXk329g_PAZCTerKcMi28","short-id":"6afd82c0"},"network":tcp}
+  - {"name":"🇭🇰 香港 B 04","type":"vless","server":"aws-link5.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"fastcdn.hoyoverse.com","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"HfZeg7YPEWJMQKBXctbNZBuBAk1CW98FoJ7AEyCEdQQ","short-id":"a49232a7"},"network":tcp}
+  - {"name":"🇭🇰 香港 B 05","type":"vless","server":"aws-link4.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"www.lamer.com.hk","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"wlh6mFICApoUIVqqQRBbS7o5X3sveqUJCRc54bH0XSg","short-id":"a31b59fe"},"network":tcp}
+  - {"name":"🇭🇰 香港 B 06","type":"vless","server":"aws-link3.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"www.lamer.com.hk","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"ux5T2jsYXnAMuf4eILTucbcX1xd1OwocOEkYetmUyAs","short-id":"3206e665"},"network":tcp}
+ 
 - name: 节点选择
   type: select
   proxies:  
     - 🇭🇰 香港 A 01
     - 🇭🇰 香港 A 02
-    - 🇭🇰 香港 A 03
-    - 🇭🇰 香港 A 04
-    - 🇭🇰 香港 A 05
-    - 🇭🇰 香港 A 06
     - 🇭🇰 香港 B 01
     - 🇭🇰 香港 B 02
     - 🇭🇰 香港 B 03
     - 🇭🇰 香港 B 04
     - 🇭🇰 香港 B 05
     - 🇭🇰 香港 B 06
-    - 🇭🇰 香港 B 07
-    - 🇭🇰 香港 B 08
-    - 🇭🇰 香港 C 01
-    - 🇭🇰 香港 C 02
-    - 🇭🇰 香港 C 03
-    - 🇭🇰 香港 C 04
-    - 🇭🇰 香港 C 05
-    - 🇭🇰 香港 C 06
+
 
 rules:
 - DOMAIN-SUFFIX,appspot.com,节点选择
