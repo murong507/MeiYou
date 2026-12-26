@@ -21,9 +21,10 @@ proxies:
   - {"name":"🇭🇰 香港 B 05","type":"vless","server":"aws-link4.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"www.lamer.com.hk","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"wlh6mFICApoUIVqqQRBbS7o5X3sveqUJCRc54bH0XSg","short-id":"a31b59fe"},"network":tcp}
   - {"name":"🇭🇰 香港 B 06","type":"vless","server":"aws-link3.lxyun.xyz","port":443,"uuid":"3368b44e-a824-4b2a-8125-f96a37817f98","tls":true,"servername":"www.lamer.com.hk","flow":"xtls-rprx-vision","client-fingerprint":safari,"skip-cert-verify":false,"reality-opts":{"public-key":"ux5T2jsYXnAMuf4eILTucbcX1xd1OwocOEkYetmUyAs","short-id":"3206e665"},"network":tcp}
  
+proxy-groups:
 - name: 节点选择
   type: select
-  proxies:  
+  proxies:   
     - 🇭🇰 香港 A 01
     - 🇭🇰 香港 A 02
     - 🇭🇰 香港 B 01
@@ -32,8 +33,7 @@ proxies:
     - 🇭🇰 香港 B 04
     - 🇭🇰 香港 B 05
     - 🇭🇰 香港 B 06
-
-
+    
 rules:
 - DOMAIN-SUFFIX,appspot.com,节点选择
 - DOMAIN-SUFFIX,blogger.com,节点选择
