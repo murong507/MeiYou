@@ -41,14 +41,14 @@ proxies:
   - {"name":"🇭🇰 香港 A 07","type":"trojan","server":"vd.fireduocc.com","port":27896,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"v1-dy.ixigua.com","udp":true}
   - {"name":"🇭🇰 香港 A 08","type":"trojan","server":"2xp.fireduocc.com","port":24572,"password":"37330c66-6291-4b70-976d-07bf64e724c9","skip-cert-verify":true,"sni":"v1-dy.ixigua.com","udp":true}
 
-  - {"name":"🇭🇰 香港 B 01","server":"aliyun-gz.linkcubecloud.com","port":8101,"type":"trojan","password":"CEC02D49-5C5D-4762-804B-8F45B1E9BBCD","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 B 02","server":"aliyun-gz.linkcubecloud.com","port":8103,"type":"trojan","password":"CEC02D49-5C5D-4762-804B-8F45B1E9BBCD","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 B 03","server":"aliyun-gz.linkcubecloud.com","port":8102,"type":"trojan","password":"CEC02D49-5C5D-4762-804B-8F45B1E9BBCD","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 B 04","server":"aliyun-gz.linkcubecloud.com","port":8100,"type":"trojan","password":"CEC02D49-5C5D-4762-804B-8F45B1E9BBCD","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 B 05","server":"aliyun-gz.linkcubecloud.com","port":8105,"type":"trojan","password":"CEC02D49-5C5D-4762-804B-8F45B1E9BBCD","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 B 06","server":"aliyun-gz.linkcubecloud.com","port":8107,"type":"trojan","password":"CEC02D49-5C5D-4762-804B-8F45B1E9BBCD","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 B 07","server":"aliyun-gz.linkcubecloud.com","port":8106,"type":"trojan","password":"CEC02D49-5C5D-4762-804B-8F45B1E9BBCD","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
-  - {"name":"🇭🇰 香港 B 08","server":"aliyun-gz.linkcubecloud.com","port":8104,"type":"trojan","password":"CEC02D49-5C5D-4762-804B-8F45B1E9BBCD","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 B 01","server":"aliyun-gz.linkcubecloud.com","port":8101,"type":"trojan","password":"38B404E6-3358-4F29-80B3-94BC8D754263","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 B 02","server":"aliyun-gz.linkcubecloud.com","port":8103,"type":"trojan","password":"38B404E6-3358-4F29-80B3-94BC8D754263","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 B 03","server":"aliyun-gz.linkcubecloud.com","port":8102,"type":"trojan","password":"38B404E6-3358-4F29-80B3-94BC8D754263","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 B 04","server":"aliyun-gz.linkcubecloud.com","port":8100,"type":"trojan","password":"38B404E6-3358-4F29-80B3-94BC8D754263","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 B 05","server":"aliyun-gz.linkcubecloud.com","port":8105,"type":"trojan","password":"38B404E6-3358-4F29-80B3-94BC8D754263","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 B 06","server":"aliyun-gz.linkcubecloud.com","port":8107,"type":"trojan","password":"38B404E6-3358-4F29-80B3-94BC8D754263","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 B 07","server":"aliyun-gz.linkcubecloud.com","port":8106,"type":"trojan","password":"38B404E6-3358-4F29-80B3-94BC8D754263","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
+  - {"name":"🇭🇰 香港 B 08","server":"aliyun-gz.linkcubecloud.com","port":8104,"type":"trojan","password":"38B404E6-3358-4F29-80B3-94BC8D754263","sni":"cos.ap-guangzhou.myqcloud.com","skip-cert-verify":true,"udp":true}
 
 proxy-groups:
 - name: 节点选择
